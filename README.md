@@ -1,3 +1,13 @@
+Homework assignment:
+creating an algorithm that makes a chess board and game
+
+
+
+
+
+
+
+
 # CSC110 Final Activities | Foundations Path
 
 The **Foundations** path ends with two individual components: a _final examination_ and a _Learning by Crafting_ activity. 
