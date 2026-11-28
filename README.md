@@ -1,7 +1,16 @@
 Homework assignment:
 Creating an algorithm that makes 2 dimensional pixel left-to-right arrow 
 
+LEARNING GOALS
+
+ADRESSED MISCONCEPTIONS
+
+
+
 In-class activity: 
+
+
+
 
 I will make a Blackjack scorer worksheet that can be discussed in class and try to debug it via tracing. Student responses can be collected through centimeter and then discussed together. 
 
