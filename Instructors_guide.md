@@ -17,4 +17,4 @@ This activity makes students more familiar with conditionals through students be
 • Steps: I will give the version of the worksheet with the solutions to the professor and one where there are blanks to the students. I will show sections of the code from the worksheet with the projector and students can trace the iterations and through this tracing
 also become more familiar with indexing with complex conditionals, which can help them fill in the blanks. After students have filled in the blanks, we can discuss the students’ ideas for responses together in class. A natural follow-up exercises the professor could do beyond my activity is letting the students debug their code responses.
 
-A follow-up exercise could be students trying to debug their treating mutually exclusive scoring conditionals as if they are overlapping
+A follow-up exercise could be students trying to debug their response to the "write the rules as conditionals" question. For example, students might treat mutually exclusive scoring conditionals as if they are overlapping
