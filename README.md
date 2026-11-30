@@ -27,9 +27,9 @@ Blackjack game.
 Please go to the In-class activity worksheet and fill it in. We will discuss responses together and compare solutions. 
 •
 • Learning goals: 
-tracing, conditionals
+tracing logic, conditionals
 • Common misconceptions that this works on: 
-indexing with complex conditionals and for
+writing conditionals
 
 
 
