@@ -26,11 +26,8 @@ In-class activity:
 
 Worksheet format: Use conditionals in a big if-else structure to score a hand in a
 Blackjack game.
-• A Blackjack scorer worksheet that lets students fill in some conditionals needed and these responses can be discussed in class, and we can trace the already written conditionals together. Student responses can be discussed with all of us together.
-This activity makes students more familiar with conditionals through students being exposed to a large if-else scoring structure
-• Prompts: 1. name the types of conditionals and what they do as a warm-up 2. Filling in the worksheet, 3. Discussion part
-• Steps: I will give the version of the worksheet with the solutions to the professor and one where there are blanks to the students. I will show sections of the code from the worksheet with the projector and students can trace the iterations and through this tracing
-also become more familiar with indexing with complex conditionals, which can help them fill in the blanks. After students have filled in the blanks, we can discuss the students’ ideas for responses together in class. A natural follow-up exercises the professor could do beyond my activity is letting the students debug their code responses.
+• Student instructions:
+Please go to the In-class activity worksheet and fill it in. We will discuss responses together and compare solutions. 
 •
 • Learning goals: 
 tracing, conditionals
