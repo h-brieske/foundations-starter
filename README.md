@@ -1,9 +1,22 @@
 Homework assignment:
-Creating an algorithm that makes 2 dimensional pixel left-to-right arrow 
+•	Overall task: Plan pseudocode for each subfunction of the homework file I will make and then fill each function to write an algorithm using nested loops that prints a list of spending on shopping trips and checks which trip is within the user’s budget, kind of like a receipt in a way.
+•	Subtask/function 1: Get input from user: for a trip, give their overall budget and different shopping items that are not necessities, alongside how much they are willing to pay for them (prices). Think about how you can store these separately
+•	Subtask/function 2: Determine sum: the total, overall amount of money that was spent as a total of each of the 2 trips 
+•	Subtask/function 3: check which trips fit within the budget of the user 
+•	Subtask 4: Call all the functions in the correct order in main and print spending per trip, total spending and which trips fall within the budget. 
 
-LEARNING GOALS
 
-ADRESSED MISCONCEPTIONS
+
+LEARNING GOALS:
+pseudocode, nested loops
+
+ADRESSED MISCONCEPTIONS:
+planning and writing nested loops so that they execute your goal correctly
+
+A possible solution is in the homework solution file
+
+*Note to me: put screenshot of output I expect*
+
 
 
 
@@ -11,20 +24,19 @@ In-class activity:
 
 
 
+Worksheet format: Use conditionals in a big if-else structure to score a hand in a
+Blackjack game.
+• A Blackjack scorer worksheet that lets students fill in some conditionals needed and these responses can be discussed in class, and we can trace the already written conditionals together. Student responses can be discussed with all of us together.
+This activity makes students more familiar with conditionals through students being exposed to a large if-else scoring structure
+• Prompts: 1. name the types of conditionals and what they do as a warm-up 2. Filling in the worksheet, 3. Discussion part
+• Steps: I will give the version of the worksheet with the solutions to the professor and one where there are blanks to the students. I will show sections of the code from the worksheet with the projector and students can trace the iterations and through this tracing
+also become more familiar with indexing with complex conditionals, which can help them fill in the blanks. After students have filled in the blanks, we can discuss the students’ ideas for responses together in class. A natural follow-up exercises the professor could do beyond my activity is letting the students debug their code responses.
+•
+• Learning goals: 
+tracing, conditionals
+• Common misconceptions that this works on: 
+indexing with complex conditionals and for
 
-I will make a Blackjack scorer worksheet that can be discussed in class and try to debug it via tracing. Student responses can be collected through centimeter and then discussed together. 
+A follow-up exercise could be students trying to debug their treating mutually exclusive scoring conditionals as if they are overlapping
 
 
-
-
-For each prototype and the final submission, commit and push your work to GitHub, then submit your repository through the corresponding Gradescope assignment. Your repository should contain the current versions of both artifacts, all files needed to run your code, and a `README.md`. Use the README to list the homework learning outcomes and the mistakes or misconceptions addressed by the activity. Explain how to run the code and where to find the activity materials.
-
-Keep the starter code (for example, `[Name]_HW.py`) separate from the example solution. Include any supporting Python files, images, or other materials. If your activity uses a physical manipulative, include a digital copy or enough information for an instructor to reproduce it.
-
-| Milestone | What to submit |
-|---|---|
-| **Prototype I** | A working draft of the homework’s core task and a first version of the activity’s main exercise or prompts. Include a brief outline of how the instructor will run the activity. |
-| **Prototype II · Homework** | Submit a near-complete draft with the learning outcomes, full student instructions, draft starter code, and a draft or detailed outline of the example solution. A reader should be able to follow the assignment from start to finish. |
-| **Prototype II · In-class activity** | Submit a near-complete draft with the learning goals, materials list, step-by-step instructor guide, and draft student materials for each step. Include notes on what student responses or actions would reveal about the misconceptions you identified. A reader should be able to walk through the activity from start to finish. |
-| **Demo Day** | Bring a near-complete version of your materials. Be ready to show how students would get started on the homework or walk through part of the activity. |
-| **Final submission** | The complete homework instructions, learning outcomes, starter code, and working example solution. Include the finished instructor guide, student materials, README, and supporting files. |
