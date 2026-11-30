@@ -34,6 +34,5 @@ tracing, conditionals
 • Common misconceptions that this works on: 
 indexing with complex conditionals and for
 
-A follow-up exercise could be students trying to debug their treating mutually exclusive scoring conditionals as if they are overlapping
 
 
