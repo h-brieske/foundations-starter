@@ -15,9 +15,6 @@ planning and writing nested loops so that they execute your goal correctly
 
 A possible solution is in the homework solution file
 
-*Note to me: put screenshot of output I expect*
-
-
 
 
 In-class activity: 
