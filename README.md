@@ -18,9 +18,12 @@ planning and writing nested loops so that they execute your goal correctly
 
 A possible solution is in the homework solution file
 
+<<<<<<< HEAD
 
 
 
+=======
+>>>>>>> 9394b6bf09b88577901d280cbeef7126c2e0db5d
 
 
 In-class activity: 
@@ -29,6 +32,7 @@ In-class activity:
 
 Worksheet format: Use conditionals in a big if-else structure to score a hand in a
 Blackjack game.
+<<<<<<< HEAD
 • A Blackjack scorer worksheet that lets students fill in some conditionals needed and these responses can be discussed in class, and we can trace the already written conditionals together. Student responses can be discussed with all of us together.
 This activity makes students more familiar with conditionals through students being exposed to a large if-else scoring structure
 • Prompts: 1. name the types of conditionals and what they do as a warm-up 2. Filling in the worksheet, 3. Discussion part
@@ -45,5 +49,15 @@ tracing, conditionals
 
 • ADRESSED MISCONCEPTIONS:
 Understanding how complex conditionals work 
+=======
+• Student instructions:
+Please go to the In-class activity worksheet and fill it in. We will discuss responses together and compare solutions. 
+•
+• Learning goals: 
+tracing logic, conditionals
+• Common misconceptions that this works on: 
+writing conditionals
+
+>>>>>>> 9394b6bf09b88577901d280cbeef7126c2e0db5d
 
 
