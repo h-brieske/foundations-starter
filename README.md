@@ -18,12 +18,7 @@ planning and writing nested loops so that they execute your goal correctly
 
 A possible solution is in the homework solution file
 
-<<<<<<< HEAD
 
-
-
-=======
->>>>>>> 9394b6bf09b88577901d280cbeef7126c2e0db5d
 
 
 In-class activity: 
@@ -57,7 +52,4 @@ Please go to the In-class activity worksheet and fill it in. We will discuss res
 tracing logic, conditionals
 • Common misconceptions that this works on: 
 writing conditionals
-
->>>>>>> 9394b6bf09b88577901d280cbeef7126c2e0db5d
-
 
