@@ -7,13 +7,16 @@ def get_shopping_info():
     if input == ValueError :
               print("Error: {item} Please input a float")
     return budget, prices
-def sum_of_expenditure(prices):
-    ' ' ' This function determines the sum, meaning the overall amount of money that was spent' ' '
+    #This function determines the sum, meaning the overall amount of money that was spent
     #This subfunction will help students practice nested loops
-    sumitems = sum(prices)
-    return sumitems
+    total = sum(prices)
+    return total
+    #figure out how to calculate the sum
+    output = get_total(prices)
+    print(f("Total: {result:.2f}"))
+    return total
     print(f"The sum of what th trip costs is: {sum_items}")
-def budget_check(sum_items):
+def budget_check(total):
     ' ' ' This function checks whether the trip is within the users budget. ' ' '
     if sum_items == budget or sum_items<budget:
         print("Your trip is within your budget")
@@ -22,10 +25,8 @@ def budget_check(sum_items):
 def main():
     #calls get_shopping_info
     budget, prices = get_shopping_info()
-    #calls sum_of_expenditure
-    sum_of_expenditure(prices)
     #calls budget_check
-    budget_check(sum_items)
+    budget_check(total)
     
 
 if __name__ == "__main__":
