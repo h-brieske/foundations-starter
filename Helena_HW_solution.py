@@ -1,15 +1,15 @@
 def get_shopping_info():
     ' ' ' This function gets input from the user for a shopping trip. The user should provide their overall budget and different prices of items beyond neessities that they want to buy. This function returns the inputs that have been stored as a list ' ' '
     info = {}
-    objects = (input("Please type the items you want seperated by commas: "))
+    objects = (input("Please type the items you want, seperated by commas: "))
     seperate_items = objects.split(",")
 
-    shopping_info = (input("Please type the prices of the things you want seperated by commas: "))
+    shopping_info = (input("Please type the prices of the items you want, seperated by commas: "))
     seperate = shopping_info.split(",")
     prices = [float(i) for i in seperate]
     
     for i in range(len(seperate_items)):
-        info[seperate_items[i].strip()] = prices[i]
+        info[seperate_items[i].strip()] = [prices[i]]
     
     budget = float(input("Please type your total budget for shopping: "))
     
@@ -20,7 +20,8 @@ def sum_expenditure(prices):
     #This subfunction will help students practice nested loops
     total= 0
     for index in range(len(prices)):
-        total = total + prices[index]
+        for j in range(len(prices[index])):
+            total = total + prices[index][j]
     print(f"Total: {total:.2f}")
     return total
 
