@@ -1,7 +1,8 @@
 Homework assignment: student instructions: 
 
 •	Overall task: Plan pseudocode for each subfunction of the homework file I will make and then fill each function to write an algorithm using nested loops that prints a list of spending on shopping trips and checks which trip is within the user’s budget, kind of like a receipt in a way.
-•	Subtask/function 1: Get input from user: for a trip, give their overall budget and prices of different shopping items. Think about how you can store these separately. After this, you should determine sum: the total, overall amount of money that was spent as a total for the trip 
+•	Subtask/function 1: Get input from user: for a trip, get different shopping items, alongside their prices and the users budget.
+•	Subtask/function 2: determine sum: the overall amount of money that the trip costs
 •	Subtask/function 3: check if trip fits within the budget of the user 
 •	Subtask 4: Call all the functions in the correct order in main and print spending per trip, total spending and which trips fall within the budget. 
 

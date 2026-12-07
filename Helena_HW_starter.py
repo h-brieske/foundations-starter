@@ -1,7 +1,9 @@
 def get_shopping_info():
     #This function should get input from the user for a shopping trip. The user should provide their overall budget and different prices of items beyond neessities that they want to buy. This function returns the inputs that have been stored as a list.
     #Add your docstring here
-    #This function also should determine the sum, meaning the overall amount of money that was spent.
+    pass
+def sum_expenditure():
+    #This function  should determine the sum, meaning the overall amount of money that was spent.
     #Add your docstring here
     pass
 def budget_check():
