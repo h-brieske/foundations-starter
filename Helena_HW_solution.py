@@ -11,7 +11,7 @@ def get_shopping_info():
     for i in range(len(seperate_items)):
         info[seperate_items[i].strip()] = [prices[i]]
     
-    budget = float(input("Please type your total budget for shopping: "))
+    budget = float(input("Please type your total budget for shopping, in numbers only: "))
     
     return budget,info
 
